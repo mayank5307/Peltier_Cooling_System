@@ -51,3 +51,6 @@ The device embeds a web interface directly hosted on the ESP32, allowing users t
 * **Platform:** Arduino Framework / ESP-IDF (ESP32 Board Package)
 * **Core Libraries:** `WiFi`, `WebServer`, `PID_v1`, `Wire`, `Adafruit_GFX`, `Adafruit_SSD1306`, `OneWire`, `DallasTemperature`
 * **Frontend:** Embedded HTML5 / CSS3 web UI served natively over HTTP
+
+
+Licence Holdeer- Candore Bioscience
