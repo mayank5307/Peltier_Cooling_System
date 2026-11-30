@@ -53,4 +53,4 @@ The device embeds a web interface directly hosted on the ESP32, allowing users t
 * **Frontend:** Embedded HTML5 / CSS3 web UI served natively over HTTP
 
 
-Licence Holdeer- Candore Bioscience
+Licence Holder- Candore Bioscience
